@@ -424,6 +424,10 @@
 | tarotcardsloth | <img src="images/tarotcardsloth.png" width="64" alt="tarotcardsloth"> |  |
 | bedgesloth | <img src="images/bedgesloth.png" width="64" alt="bedgesloth"> |  |
 | glamsloth | <img src="images/glamsloth.png" width="64" alt="glamsloth"> |  |
+| mathsloth | <img src="images/mathsloth.gif" width="64" alt="mathsloth"> |  |
+| bouncysloth | <img src="images/bouncysloth.gif" width="64" alt="bouncysloth"> |  |
+| burgersloth | <img src="images/burgersloth.png" width="64" alt="burgersloth"> |  |
+| cogsloth | <img src="images/cogsloth.gif" width="64" alt="cogsloth"> |  |
 
 ## bedges
 

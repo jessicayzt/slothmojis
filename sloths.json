@@ -2167,5 +2167,25 @@
     "name": "glamsloth",
     "file": "glamsloth.png",
     "aliases": []
+  },
+  {
+    "name": "mathsloth",
+    "file": "mathsloth.gif",
+    "aliases": []
+  },
+  {
+    "name": "bouncysloth",
+    "file": "bouncysloth.gif",
+    "aliases": []
+  },
+  {
+    "name": "burgersloth",
+    "file": "burgersloth.png",
+    "aliases": []
+  },
+  {
+    "name": "cogsloth",
+    "file": "cogsloth.gif",
+    "aliases": []
   }
 ]
